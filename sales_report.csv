@@ -1,0 +1,7 @@
+Product,Category,Quantity,Price,Total_Sales
+Laptop,Electronics,2,50000,100000
+Mobile,Electronics,3,15000,45000
+Laptop,Electronics,1,50000,50000
+Tablet,Electronics,4,20000,80000
+Mobile,Electronics,2,15000,30000
+Tablet,Electronics,3,20000,60000
